@@ -1,5 +1,5 @@
 {
-  "dtype": "float64",
+  "dtype": "float32",
   "shape": [
     2,
     6
